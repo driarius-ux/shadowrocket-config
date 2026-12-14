@@ -1,0 +1,21 @@
+# NAME: ru_direct.list
+# AUTHOR: driarius-ux
+# REPO: https://github.com/driarius-ux/shadowrocket-config
+# UPDATED: 2026-12-14 10:42:38 MSK
+# SOURCE: source/ru_direct.list
+# TOTAL: 15
+DOMAIN-SUFFIX,avito.ru
+DOMAIN-SUFFIX,imgsmail.ru
+DOMAIN-SUFFIX,mail.ru
+DOMAIN-SUFFIX,mradx.net
+DOMAIN-SUFFIX,ok.ru
+DOMAIN-SUFFIX,ozon.ru
+DOMAIN-SUFFIX,ru
+DOMAIN-SUFFIX,su
+DOMAIN-SUFFIX,vk-cdn.net
+DOMAIN-SUFFIX,vk-portal.net
+DOMAIN-SUFFIX,vk.com
+DOMAIN-SUFFIX,xn--p1ai
+DOMAIN-SUFFIX,yandex.net
+DOMAIN-SUFFIX,yandex.ru
+DOMAIN-SUFFIX,yastatic.net

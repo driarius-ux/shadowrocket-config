@@ -1,0 +1,15 @@
+# NAME: apple_direct.list
+# AUTHOR: driarius-ux
+# REPO: https://github.com/driarius-ux/shadowrocket-config
+# UPDATED: 2026-12-14 10:42:38 MSK
+# SOURCE: source/apple_direct.list
+# TOTAL: 9
+DOMAIN-SUFFIX,aaplimg.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,apple-dns.net
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,cdn-apple.com
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mzstatic.com

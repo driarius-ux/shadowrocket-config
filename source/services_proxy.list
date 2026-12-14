@@ -1,0 +1,108 @@
+# Популярные зарубежные и рабочие сервисы (PROXY)
+# Используются в sr_ru_geo.conf (перед GEOIP,RU, чтобы CDN/Cloudflare не уходили в DIRECT)
+# и в выборочном профиле sr_ru_basic.conf (FINAL,DIRECT).
+
+# GitHub
+github.com
+github.io
+githubassets.com
+githubusercontent.com
+
+# Discord
+discord.com
+discordapp.com
+discordapp.net
+discord.gg
+dis.gd
+
+# X / Twitter
+x.com
+twitter.com
+twimg.com
+t.co
+
+# Canva & Design
+canva.com
+canva.dev
+canva.site
+framer.com
+framer.website
+framerusercontent.com
+
+# AI / Media / Video tools
+fal.ai
+fal.run
+fal.media
+runwayml.com
+veed.io
+kapwing.com
+elevenlabs.io
+deepl.com
+manus.im
+mcpmarket.com
+mux.com
+
+# Productivity / Dev / Tools
+notion.so
+notionusercontent.com
+passwork.io
+passwork.pro
+anydesk.com
+stripe.com
+medium.com
+reddit.com
+stackoverflow.com
+stackexchange.com
+linkedin.com
+licdn.com
+proton.me
+protonmail.com
+ntc.party
+dnsleaktest.com
+
+# DJ / Music / Entertainment
+rekordbox.com
+pioneerdj.com
+rockstargames.com
+rsg.sc
+netflix.com
+nflximg.net
+nflxvideo.net
+nflxso.net
+nflxext.com
+spotify.com
+scdn.co
+spotifycdn.com
+spotilocal.com
+vimeo.com
+vimeocdn.com
+aol.com
+
+# Google / YouTube / AWS
+youtube.com
+youtu.be
+googlevideo.com
+ytimg.com
+yt3.ggpht.com
+yt4.ggpht.com
+youtube-nocookie.com
+gmail.com
+amazon.com
+s3.amazonaws.com
+
+# Microsoft (порталы, загрузки, обновления, образы)
+live.com
+outlook.com
+hotmail.com
+developer.microsoft.com
+login.microsoftonline.com
+www.microsoft.com
+software-download.microsoft.com
+download.microsoft.com
+officecdn.microsoft.com
+vlscppe.microsoft.com
+ov-df.microsoft.com
+go.microsoft.com
+api.cdp.microsoft.com
+fe3.delivery.mp.microsoft.com
+tas01.cwsapp.update.microsoft.com

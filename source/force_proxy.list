@@ -1,0 +1,59 @@
+# Сервисы с принудительным маршрутом через PROXY (применяются ДО GEOIP,RU)
+# Причина: часть сервисов на Cloudflare/CDN отдаёт российские IP и без явного правила
+# уходит в DIRECT, где блокируется или режется по гео.
+
+# OpenAI / ChatGPT
+openai.com
+chatgpt.com
+oaistatic.com
+oaiusercontent.com
+sora.com
+searchgpt.com
+
+# Anthropic / Claude
+anthropic.com
+claude.ai
+claude.com
+
+# xAI / Grok
+x.ai
+xai.com
+grok.com
+
+# Bybit
+bybit.com
+bytick.com
+bybitglobal.com
+
+# Meta (Instagram / Facebook / Threads / WhatsApp)
+instagram.com
+cdninstagram.com
+ig.me
+facebook.com
+fb.com
+fbcdn.net
+fbsbx.com
+meta.com
+threads.net
+threads.com
+whatsapp.com
+whatsapp.net
+wa.me
+
+# Telegram
+telegram.org
+t.me
+tdesktop.com
+telegra.ph
+telesco.pe
+tx.me
+
+# TikTok (устойчивые CDN/API)
+cp-rp16-normal-ycru.tiktokv.com
+p16-sign-sg.tiktokcdn.com
+p16-sign-va.tiktokcdn.com
+sf-ssp.tiktokcdn.com
+
+# Диагностика и проверка выхода / медиа
+habr.com
+net.coffee

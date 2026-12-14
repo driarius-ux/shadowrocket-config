@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shadowrocket Config — установка в 1 касание</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0b0d12;
+      --card: #141821;
+      --border: #252c3b;
+      --text: #eef2f7;
+      --muted: #98a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --badge-bg: rgba(59, 130, 246, 0.16);
+      --badge-text: #7db4ff;
+      --btn-sec: #1e2533;
+      --btn-sec-hover: #293244;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f7fb;
+        --card: #ffffff;
+        --border: #dde3ee;
+        --text: #111827;
+        --muted: #526074;
+        --accent: #2563eb;
+        --accent-hover: #1d4ed8;
+        --badge-bg: rgba(37, 99, 235, 0.1);
+        --badge-text: #1d4ed8;
+        --btn-sec: #eef2f8;
+        --btn-sec-hover: #e2e8f2;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 24px 16px 48px;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; }
+    header { margin-bottom: 24px; }
+    h1 { font-size: 1.65rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); margin: 0; font-size: 0.96rem; }
+    .steps {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin: 20px 0 24px;
+    }
+    .steps h2 { font-size: 1.02rem; margin: 0 0 10px; }
+    .steps ol { margin: 0; padding-left: 20px; color: var(--muted); font-size: 0.93rem; }
+    .steps li { margin-bottom: 6px; }
+    .steps strong { color: var(--text); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .card h3 { margin: 0; font-size: 1.08rem; }
+    .badge {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      white-space: nowrap;
+    }
+    .desc { color: var(--muted); font-size: 0.9rem; margin: 0; flex: 1; }
+    .qr-box {
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+      background: #ffffff;
+      border-radius: 10px;
+      width: 176px;
+      margin: 2px auto;
+    }
+    .qr-box img { width: 156px; height: 156px; display: block; image-rendering: pixelated; }
+    .actions { display: flex; flex-direction: column; gap: 8px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      border: 0;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-sec { background: var(--btn-sec); color: var(--text); }
+    .btn-sec:hover { background: var(--btn-sec-hover); }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    footer a { color: var(--badge-text); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Shadowrocket Config</h1>
+      <p class="lead">Универсальные профили маршрутизации для Shadowrocket на iPhone, iPad и Mac. Российские IP обновляются автоматически — вручную настраивать GeoLite2 Database не нужно.</p>
+    </header>
+
+    <section class="steps">
+      <h2>Порядок настройки (1 раз на устройстве)</h2>
+      <ol>
+        <li>На вкладке <strong>Home</strong> добавьте ваш сервер или подписку.</li>
+        <li>Нажмите <strong>«Установить в Shadowrocket»</strong> на нужном профиле ниже (или отсканируйте QR прямо в приложении) → нажмите <strong>Use Config</strong>.</li>
+        <li>На главном экране выберите <strong>Global Routing → Config</strong>.</li>
+        <li>Для фонового обновления включите <strong>Settings → Config → Auto Background Update</strong> (URL автообновления уже прописан внутри конфига).</li>
+      </ol>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <div class="card-head">
+          <h3>sr_ru_geo.conf</h3>
+          <span class="badge">Рекомендуется</span>
+        </div>
+        <p class="desc">Основной гео-профиль (<code>FINAL,PROXY</code>): AI, мессенджеры, соцсети, медиа и зарубежные сервисы принудительно в <code>PROXY</code>; локальные сети, Apple/iCloud, Huawei/Zebra, РФ-домены и автообновляемые РФ-подсети (<code>ips_ru_direct.list</code>) — <code>DIRECT</code>.</p>
+        <div class="qr-box"><img src="qr/sr_ru_geo.png" alt="QR sr_ru_geo.conf" /></div>
+        <div class="actions">
+          <a class="btn btn-primary" href="shadowrocket://config/add/https://cdn.jsdelivr.net/gh/driarius-ux/shadowrocket-config@main/conf/sr_ru_geo.conf">Установить в Shadowrocket</a>
+          <button class="btn btn-sec" type="button" data-copy="https://cdn.jsdelivr.net/gh/driarius-ux/shadowrocket-config@main/conf/sr_ru_geo.conf">Скопировать URL (jsDelivr)</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>sr_ru_geo_adblock.conf</h3>
+          <span class="badge">Geo + AdBlock</span>
+        </div>
+        <p class="desc">Полный функционал <code>sr_ru_geo.conf</code> плюс блокировка рекламы (<code>Advertising.list → REJECT</code>).</p>
+        <div class="qr-box"><img src="qr/sr_ru_geo_adblock.png" alt="QR sr_ru_geo_adblock.conf" /></div>
+        <div class="actions">
+          <a class="btn btn-primary" href="shadowrocket://config/add/https://cdn.jsdelivr.net/gh/driarius-ux/shadowrocket-config@main/conf/sr_ru_geo_adblock.conf">Установить в Shadowrocket</a>
+          <button class="btn btn-sec" type="button" data-copy="https://cdn.jsdelivr.net/gh/driarius-ux/shadowrocket-config@main/conf/sr_ru_geo_adblock.conf">Скопировать URL (jsDelivr)</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>sr_ru_basic.conf</h3>
+          <span class="badge">Выборочный</span>
+        </div>
+        <p class="desc">Режим <code>FINAL,DIRECT</code>: всё идёт напрямую, через <code>PROXY</code> — только популярные зарубежные сервисы, списки сообщества, YouTube/Spotify/Netflix/Vimeo, мессенджеры и голосовые порты.</p>
+        <div class="qr-box"><img src="qr/sr_ru_basic.png" alt="QR sr_ru_basic.conf" /></div>
+        <div class="actions">
+          <a class="btn btn-primary" href="shadowrocket://config/add/https://cdn.jsdelivr.net/gh/driarius-ux/shadowrocket-config@main/conf/sr_ru_basic.conf">Установить в Shadowrocket</a>
+          <button class="btn btn-sec" type="button" data-copy="https://cdn.jsdelivr.net/gh/driarius-ux/shadowrocket-config@main/conf/sr_ru_basic.conf">Скопировать URL (jsDelivr)</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>sr_ru_whitelist.conf</h3>
+          <span class="badge">Белые списки</span>
+        </div>
+        <p class="desc">Белые списки РФ + Apple/iCloud напрямую (<code>DIRECT</code>), весь остальной трафик — через <code>PROXY</code>.</p>
+        <div class="qr-box"><img src="qr/sr_ru_whitelist.png" alt="QR sr_ru_whitelist.conf" /></div>
+        <div class="actions">
+          <a class="btn btn-primary" href="shadowrocket://config/add/https://cdn.jsdelivr.net/gh/driarius-ux/shadowrocket-config@main/conf/sr_ru_whitelist.conf">Установить в Shadowrocket</a>
+          <button class="btn btn-sec" type="button" data-copy="https://cdn.jsdelivr.net/gh/driarius-ux/shadowrocket-config@main/conf/sr_ru_whitelist.conf">Скопировать URL (jsDelivr)</button>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <span>Списки и профили обновляются автоматически каждый день в 03:00 MSK.</span>
+      <a href="https://github.com/driarius-ux/shadowrocket-config">GitHub репозиторий</a>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('[data-copy]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const url = btn.getAttribute('data-copy');
+        const orig = btn.textContent;
+        try {
+          await navigator.clipboard.writeText(url);
+          btn.textContent = 'Скопировано!';
+        } catch {
+          prompt('Скопируйте URL:', url);
+        }
+        setTimeout(() => { btn.textContent = orig; }, 1600);
+      });
+    });
+  </script>
+</body>
+</html>

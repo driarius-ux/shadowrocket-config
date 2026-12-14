@@ -1,0 +1,12 @@
+# Apple / iCloud — напрямую (DIRECT)
+# Видео iCloud, App Store и системные обновления идут через ближние CDN,
+# минуя зарубежный выходной узел.
+icloud.com
+icloud-content.com
+apple.com
+apple-dns.net
+aaplimg.com
+cdn-apple.com
+mzstatic.com
+apple-cloudkit.com
+me.com

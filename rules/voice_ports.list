@@ -1,0 +1,13 @@
+# NAME: voice_ports.list
+# AUTHOR: driarius-ux
+# REPO: https://github.com/driarius-ux/shadowrocket-config
+# UPDATED: 2026-12-14 10:42:38 MSK
+# SOURCE: source/voice_ports.list
+# TOTAL: 7
+DST-PORT,3478
+DST-PORT,3480
+DST-PORT,3484
+DST-PORT,5222
+DST-PORT,596-599
+DST-PORT,1400
+DST-PORT,19302-19309

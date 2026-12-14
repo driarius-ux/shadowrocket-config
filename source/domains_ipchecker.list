@@ -1,0 +1,8 @@
+# Чекеры IP, используемые российскими приложениями (банки, маркетплейсы, карты)
+# В sr_ru_geo.conf направляются в DIRECT, чтобы РФ-приложения не видели прокси.
+checkip.amazonaws.com
+eu.2gis.com
+ifconfig.me
+ipify.org
+ping.ozon.kz
+x5static.net

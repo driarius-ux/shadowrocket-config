@@ -1,0 +1,46 @@
+# NAME: force_proxy.list
+# AUTHOR: driarius-ux
+# REPO: https://github.com/driarius-ux/shadowrocket-config
+# UPDATED: 2026-12-14 10:42:38 MSK
+# SOURCE: source/force_proxy.list
+# TOTAL: 40
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybitglobal.com
+DOMAIN-SUFFIX,bytick.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,cp-rp16-normal-ycru.tiktokv.com
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,habr.com
+DOMAIN-SUFFIX,ig.me
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,net.coffee
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,p16-sign-sg.tiktokcdn.com
+DOMAIN-SUFFIX,p16-sign-va.tiktokcdn.com
+DOMAIN-SUFFIX,searchgpt.com
+DOMAIN-SUFFIX,sf-ssp.tiktokcdn.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,t.me
+DOMAIN-SUFFIX,tdesktop.com
+DOMAIN-SUFFIX,telegra.ph
+DOMAIN-SUFFIX,telegram.org
+DOMAIN-SUFFIX,telesco.pe
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,tx.me
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,xai.com

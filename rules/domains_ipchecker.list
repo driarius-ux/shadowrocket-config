@@ -1,0 +1,12 @@
+# NAME: domains_ipchecker.list
+# AUTHOR: driarius-ux
+# REPO: https://github.com/driarius-ux/shadowrocket-config
+# UPDATED: 2026-12-14 10:42:38 MSK
+# SOURCE: source/domains_ipchecker.list
+# TOTAL: 6
+DOMAIN-SUFFIX,checkip.amazonaws.com
+DOMAIN-SUFFIX,eu.2gis.com
+DOMAIN-SUFFIX,ifconfig.me
+DOMAIN-SUFFIX,ipify.org
+DOMAIN-SUFFIX,ping.ozon.kz
+DOMAIN-SUFFIX,x5static.net

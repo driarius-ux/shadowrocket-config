@@ -1,0 +1,4 @@
+# Вендоры и сервисы с жёстким антифродом/Akamai, которые режут VPN-выходы (403 Access Denied)
+# Направляются напрямую (DIRECT) до FINAL,PROXY.
+huawei.com
+zebra.com

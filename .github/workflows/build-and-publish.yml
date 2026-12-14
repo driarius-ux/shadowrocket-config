@@ -1,0 +1,50 @@
+name: Build and publish Shadowrocket config
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 03:00 Europe/Moscow = 00:00 UTC
+    - cron: "0 0 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "source/**"
+      - "tools/**"
+      - ".github/workflows/build-and-publish.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build rules and configs
+        run: python3 tools/build.py
+
+      - name: Commit and push if rules or configs changed
+        run: |
+          # Игнорируем изменения, состоящие только из строки timestamp (# UPDATED / # @... built on)
+          changed=$(git diff --unified=0 -- rules conf | grep -E '^[+-]' | grep -Ev '^(\+\+\+|---)' | grep -Ev '^[+-]# (UPDATED:|@driarius-ux .* built on )' || true)
+          untracked=$(git ls-files --others --exclude-standard -- rules conf)
+          if [ -z "$changed" ] && [ -z "$untracked" ]; then
+            echo "No meaningful rule or config changes; skipping commit."
+            git checkout -- rules conf
+            exit 0
+          fi
+          git config --local user.name "github-actions[bot]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git add rules conf
+          git commit -m "Auto: update Shadowrocket rules and configs [skip ci]"
+          git push origin "HEAD:${GITHUB_REF}"

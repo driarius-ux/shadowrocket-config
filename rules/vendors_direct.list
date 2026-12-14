@@ -1,0 +1,8 @@
+# NAME: vendors_direct.list
+# AUTHOR: driarius-ux
+# REPO: https://github.com/driarius-ux/shadowrocket-config
+# UPDATED: 2026-12-14 10:42:38 MSK
+# SOURCE: source/vendors_direct.list
+# TOTAL: 2
+DOMAIN-SUFFIX,huawei.com
+DOMAIN-SUFFIX,zebra.com

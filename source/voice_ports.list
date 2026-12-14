@@ -1,0 +1,13 @@
+# Голосовые и видеозвонки (WhatsApp / Telegram / Google Meet)
+# Внутри RULE-SET указываются только типы и порты без policy.
+# WhatsApp / Telegram / FaceTime STUN/TURN
+DST-PORT,3478
+DST-PORT,3480
+DST-PORT,3484
+# WhatsApp XMPP/Video
+DST-PORT,5222
+# Telegram Voice / Video (RTP / P2P) & Signaling
+DST-PORT,596-599
+DST-PORT,1400
+# Google Meet
+DST-PORT,19302-19309
