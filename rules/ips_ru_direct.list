@@ -1,7 +1,7 @@
 # NAME: ips_ru_direct.list
 # AUTHOR: driarius-ux
 # REPO: https://github.com/driarius-ux/shadowrocket-config
-# UPDATED: 2026-12-14 10:42:38 MSK
+# UPDATED: 2026-12-15 20:59:02 MSK
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/ru.list
 # TOTAL: 13272
 IP-CIDR,2.16.20.0/23
