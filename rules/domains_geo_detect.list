@@ -1,7 +1,7 @@
 # NAME: domains_geo_detect.list
 # AUTHOR: driarius-ux
 # REPO: https://github.com/driarius-ux/shadowrocket-config
-# UPDATED: 2026-12-17 07:22:38 MSK
+# UPDATED: 2026-12-24 07:38:23 MSK
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ip-geo-detect.list
 # TOTAL: 1665
 DOMAIN-SUFFIX,1ip.fr
